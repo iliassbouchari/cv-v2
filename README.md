@@ -33,6 +33,34 @@ Bilingual French and English, light and dark, one static page served by GitHub P
 
 Each case states how it was verified and where the trace is (report chapter, repo file). The scripts and the architecture docs are public in the [CMC Infrastructure Toolkit](https://github.com/iliassbouchari/cmc-infrastructure-toolkit).
 
+### Visual walkthrough
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-motion/case-selector-static-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-motion/case-selector-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/wabi-motion/case-selector-mobile.svg">
+  <img src="assets/wabi-motion/case-selector.svg" width="100%" alt="Three illustrated case-study cards light up in sequence. The original WABI character jumps between the case cards.">
+</picture>
+
+<details>
+<summary>Two more visual guides</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-motion/evidence-chain-static-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-motion/evidence-chain-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/wabi-motion/evidence-chain-mobile.svg">
+  <img src="assets/wabi-motion/evidence-chain.svg" width="100%" alt="Three numbered cards trace a case study from its problem to its result. The original WABI character inspects the result.">
+</picture>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-motion/terminal-guide-static-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-motion/terminal-guide-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/wabi-motion/terminal-guide-mobile.svg">
+  <img src="assets/wabi-motion/terminal-guide.svg" width="100%" alt="A terminal preview lists help, projects and cat cv.pdf. The original WABI character types in the terminal.">
+</picture>
+
+</details>
+
 ## What is on the page
 
 | Section | Content |
